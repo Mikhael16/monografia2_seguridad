@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+test_input.jpg
+test_output.jpg
+processed_result.jpg
+*.pt
